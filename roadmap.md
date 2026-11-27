@@ -1,0 +1,21 @@
+# School examination portal
+- [x] Make PYQ add/delete Admin-only; students view only
+- [x] Add class assignments posted by teachers, visible only to that class's students
+- [ ] Test Student, Teacher and Admin sign-in, refresh and sign-out end-to-end — requires valid school login credentials for each role
+- [x] Add private PYQs by class, subject and year with upload and download
+- [x] Keep PYQ add/delete Admin-only; teachers and students can view/download authorized papers
+- [x] Verify clear exam guidance when teacher assignments or selected class subjects are missing
+- [x] Replace the public demo dashboard with Student, Teacher and Admin login choices and role-specific post-login content
+- [x] Restrict teacher/student UID creation and portal password controls to Super Admin; verify admin creation and direct teacher/student rejection
+- [x] Cloud schema, role permissions, account provisioning and UID login
+- [x] Admin dashboard and management pages
+- [x] Teacher marks entry, validation and submission locking
+- [x] Centralized atomic publication and scheduled declaration
+- [x] Student private results and downloadable marksheets
+- [x] Imports, exports, audit history and password changes
+- [x] Verify admin, teacher and student login, submission locking, hidden marks, publication, scheduling and PDF download
+- [x] Provision rstutorials80@gmail.com as Super Admin with a private password-setting invitation
+- [x] Verify administrator role, password validation, and rejection without an invitation
+- [x] Add Google verification and on-page Super Admin password creation without an email link
+- [x] Verify on-page setup controls, signed-out access checks, and desktop/mobile layout
+- [ ] Complete real Google verification and password creation — requires the owner to verify their Google account
